@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import TodoList from "@/components/TodoList";
 import Notes from "@/components/Notes";
 import Ronaldo from "@/components/Ronaldo";
+import Messi from "@/components/Messi";
 
 export default function Home() {
   return (
@@ -10,7 +11,10 @@ export default function Home() {
         <Header />
         <TodoList />
         <Notes />
-        <Ronaldo />
+        <div className="grid grid-cols-2 gap-6">
+          <Ronaldo />
+          <Messi />
+        </div>
       </div>
     </main>
   );
