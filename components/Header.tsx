@@ -36,9 +36,9 @@ export default function Header({ email }: HeaderProps) {
         <h1 className="text-3xl font-semibold text-gray-900 dark:text-gray-100">
           {greeting}, Art
         </h1>
+        <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">Welcome back, {email}</p>
       </div>
       <div className="flex items-center gap-3">
-        <span className="text-sm text-gray-500 dark:text-gray-400 hidden sm:block">{email}</span>
         <button
           onClick={signOut}
           className="text-sm text-gray-500 dark:text-gray-400 hover:text-red-500 transition-colors"
